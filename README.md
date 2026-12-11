@@ -19,7 +19,10 @@ Tenho experiência no desenvolvimento de aplicações Full Stack, atuando tanto 
 
 **Database**
 
-![Database](https://skillicons.dev/icons?i=mysql,postgres)
+![SQL Server](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg)
+![Oracle](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg)
+![MySQL](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg)
+![PostgreSQL](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg)
 
 **Tools**
 
