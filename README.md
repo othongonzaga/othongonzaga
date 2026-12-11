@@ -1,32 +1,37 @@
-<h1>Olá, eu sou Othon Gonzaga, Software Developer</h1>
 
-<p>
-  Um curioso e apaixonado por tecnologia, estou desde 2021 inserido na programação. 
-  Busco sempre estar melhorando e evoluindo cada vez mais.
-</p>
+# Olá, eu sou Othon Gonzaga! 👋
 
-<table>
-  <tr>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" alt="Js" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg" alt="TS" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="Csharp" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySql" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" height="30" width="40" /></td>
-    <td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="NodeJs" height="30" width="40" /></td>
-  </tr>
-</table>
+### Software Developer | C# .NET | Full Stack
 
-<br />
+Desenvolvedor de Software desde 2021, com foco no ecossistema .NET e desenvolvimento de aplicações Full Stack.
 
-<div> 
-  <a href="https://www.linkedin.com/in/othon-gonzaga-7bb4501a4/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a> 
-  <a href="mailto:othoncesargonzagabarbosa@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=red">
-  </a>
-</div>
+Tenho experiência no desenvolvimento de aplicações Full Stack, atuando tanto no backend quanto no frontend. Gosto de transformar ideias em soluções funcionais, explorar novas tecnologias e aprimorar continuamente minhas habilidades, sempre valorizando boas práticas e qualidade de código.
+
+## 💻 Tecnologias e ferramentas
+
+**Backend**
+
+![Backend](https://skillicons.dev/icons?i=cs,dotnet)
+
+**Frontend**
+
+![Frontend](https://skillicons.dev/icons?i=js,ts,react,angular,html,css)
+
+**Database**
+
+![Database](https://skillicons.dev/icons?i=mysql,postgres)
+
+**Tools**
+
+![Tools](https://skillicons.dev/icons?i=git,github,docker,azure)
+
+## 📚 Atualmente estudando
+
+- Arquitetura de Software
+- Testes automatizados
+- Angular e TypeScript
+- Boas práticas com .NET
+
+## 🌐 Vamos nos conectar?
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/othon-gonzaga-dev/)
